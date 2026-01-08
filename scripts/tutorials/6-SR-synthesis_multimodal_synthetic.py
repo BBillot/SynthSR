@@ -3,7 +3,7 @@ regress HR synthetic T1 scans from LR T1 and T2 scans. Thus this script produces
 target, and aligned HR synthetic scans (input channels) simulating T1 and T2 scans acquired at LR.
 
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot

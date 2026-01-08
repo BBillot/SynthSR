@@ -1,7 +1,7 @@
 """This script trains a SR model for diffusion MRI (log-tensors) using also structural T1 and T2 as inputs.
 
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot

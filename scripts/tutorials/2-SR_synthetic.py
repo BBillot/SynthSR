@@ -3,7 +3,7 @@ scans (regression targets, or output channel). Therefore this script does not us
 Because we do straight SR, the input channel is generated directly by blurring/downsampling the HR target regression
 target, which are not corrupted nor downsampled in any way.
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot

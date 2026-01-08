@@ -3,7 +3,7 @@ maps are available with corresponding T1 scans. Thus this script produces pairs 
 HR synthetic scans, simulating LR T2 scans.
 
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot

@@ -2,7 +2,7 @@
 images are available, this script produces synthetic pairs of LR T2 scans along with aligned HR T1 scans.
 
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot

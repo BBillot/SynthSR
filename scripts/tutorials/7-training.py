@@ -3,7 +3,7 @@ we use T1 and T2 synthetic as input channels (at HR but simulating data acquired
 regression target.
 
 
-If you use this code, please the SynthSR paper in:
+If you use this code, please cite the SynthSR paper in:
 https://github.com/BBillot/SynthSR/blob/master/bibtex.bib
 
 Copyright 2020 Benjamin Billot
